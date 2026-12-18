@@ -217,8 +217,6 @@
   .page-hero h1{font-size:clamp(32px,5vw,52px);font-weight:800;max-width:18em}
   .page-hero .lede{margin-top:16px;color:var(--hero-muted);font-size:clamp(16.5px,2.2vw,19.5px);max-width:44em}
   .page-hero .lede strong{color:var(--hero-ink)}
-  .crumb{font-size:14px;font-weight:700;margin-bottom:14px}
-  .crumb a{color:var(--accent);text-decoration:none;padding:8px 0;display:inline-block;min-height:36px}
   .prose{max-width:800px}
   .prose h2{font-size:clamp(24px,3.4vw,32px);margin:40px 0 12px}
   .prose h3{font-size:21px;margin:28px 0 8px}
@@ -226,8 +224,6 @@
   .prose p strong,.prose li strong{color:var(--ink)}
   .prose ul,.prose ol{color:var(--muted);margin:0 0 16px;padding-left:22px;display:grid;gap:8px}
   .prose .lead{font-size:19px;color:var(--ink)}
-  .callout{background:var(--amber-bg);border:1px solid var(--amber-dot);border-radius:var(--radius);padding:20px 22px;margin:22px 0}
-  .callout p{color:var(--ink);margin:0}
   .photo-row{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
   .photo-row figure,.photo-wide{margin:0}
   .photo-row img,.photo-wide img{width:100%;height:100%;min-height:240px;object-fit:cover;border-radius:var(--radius);display:block}
@@ -242,18 +238,6 @@
   .card ul{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:10px;font-size:15px;color:var(--muted)}
   .card li{display:flex;gap:10px;align-items:flex-start}
   .card li svg{flex:none;margin-top:3px}
-  a.card{text-decoration:none;display:block}
-  a.card:hover{border-color:var(--green-dot)}
-  .card .more{margin-top:16px;font-weight:800;color:var(--green);font-size:15px}
-  .metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:26px 0}
-  .metric{background:var(--green-bg);border-radius:16px;padding:20px}
-  .metric .big{font-size:30px;font-weight:800;letter-spacing:-.02em}
-  .metric p{font-size:14px;color:var(--muted);margin:5px 0 0}
-  .ba-table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;font-size:15.5px;margin:18px 0 8px}
-  .ba-table th,.ba-table td{padding:14px 16px;text-align:left;border-bottom:1px solid var(--line-soft)}
-  .ba-table th{background:var(--pine);color:var(--hero-ink);font-size:13px;letter-spacing:.08em;text-transform:uppercase}
-  .ba-table tr:last-child td{border-bottom:0}
-  .ba-table .after{font-weight:800;color:var(--green)}
   .contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:18px;margin-top:32px;align-items:start}
   .contact-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
   .contact-card h2{font-size:24px;margin-bottom:14px}
@@ -271,11 +255,9 @@
   .site-footer .fine{border-top:1px solid rgba(255,255,255,.16);margin-top:30px;padding-top:18px;font-size:13.5px}
   @media (max-width:920px){
     .cards,.cards.three,.cards.four,.contact-grid,.photo-row{grid-template-columns:1fr}
-    .metrics{grid-template-columns:1fr 1fr}
     .site-footer .foot-cols{grid-template-columns:1fr}
     .site-nav .brand{width:100%}
   }
-  @media (max-width:520px){ .metrics{grid-template-columns:1fr} .ba-table th,.ba-table td{padding:11px 10px} }
   @media print{ .site-nav,.site-footer{display:none} .page{display:none} .page.active{display:block} }
 </style>
 </head>
@@ -291,7 +273,6 @@
       <a href="#/home" data-nav="home">Home</a>
       <a href="#/electrician-services" data-nav="electrician-services">Electrician Services</a>
       <a href="#/our-story" data-nav="our-story">Our Story</a>
-      <a href="#/resources" data-nav="resources">Resources</a>
       <a href="#/contact" data-nav="contact">Contact</a>
       <a href="https://mnm-coast-power.netlify.app/" target="_blank" rel="noopener">Portal</a>
       <a class="nav-phone" href="tel:+15197039405">519-703-9405</a>
@@ -713,148 +694,6 @@
   </main>
 </div>
 
-<!-- ============ RESOURCES ============ -->
-<div class="page" data-page="resources">
-  <div class="page-hero"><div class="wrap">
-    <p class="eyebrow" style="color:var(--accent)">Resources</p>
-    <h1>Field notes from the pedestal</h1>
-    <p class="lede">Root-cause analysis and diagnostic case studies from MNM Coast Power&rsquo;s campground and marina work — what actually happens inside a pedestal, and what fixing it looks like.</p>
-  </div></div>
-  <main class="wrap"><section>
-    <div class="cards" style="margin-top:0">
-      <a class="card" href="#/resources/root-cause-analysis">
-        <p class="opt-kicker" style="font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)">Root cause analysis</p>
-        <h3 style="margin-top:8px">Root Cause Analysis of Electrical Corrosion &amp; Circuit Degradation</h3>
-        <p>How surface oxidation, pitting, live insertion and micro-arcing turn a shore-power connection into a heat source — and the regulatory reporting frame across Transport Canada and the ESA.</p>
-        <p class="more">Read the analysis &rarr;</p>
-      </a>
-      <a class="card" href="#/resources/site-93-remediation">
-        <p class="opt-kicker" style="font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)">Case study · Site 93</p>
-        <h3 style="margin-top:8px">Site 93 Remediation: Before &amp; After Conditioning</h3>
-        <p>A diagnostic engineering report: severe high-loop impedance traced to oxidation and termination failure, then restored — hot loop impedance down 77%, fault-clearing capacity up 130.9%.</p>
-        <p class="more">Read the case study &rarr;</p>
-      </a>
-    </div>
-    <div class="cta"><h2>Wondering what your pedestals look like inside?</h2><p>Every site tested and mapped green, yellow, or red — from $2,750 CAD + HST.</p>
-      <div class="hero-ctas"><a class="btn btn-gold" href="#/contact">Get your map</a><a class="btn btn-ghost" href="#/home">See the three options</a></div></div>
-  </section></main>
-</div>
-
-<!-- ============ ROOT CAUSE ANALYSIS ============ -->
-<div class="page" data-page="resources/root-cause-analysis">
-  <div class="page-hero"><div class="wrap">
-    <p class="crumb"><a href="#/resources">&larr; Resources</a></p>
-    <h1>Root Cause Analysis of Electrical Corrosion &amp; Circuit Degradation</h1>
-    <p class="lede">Environmental exposure coupled with operational stress forms localized high-resistance points along the shore power delivery path. This degradation follows a documented thermodynamic progression.</p>
-  </div></div>
-  <main class="wrap"><section><div class="prose">
-    <h2 style="margin-top:0">1. Surface oxidation</h2>
-    <p>Atmospheric exposure forms a dull copper oxide or cupric sulfide film on the brass blades of the trailer shore plug (TT-30P / 14-50P) and matching pedestal receptacles (TT-30R). Copper oxide acts as an electrical insulator rather than a conductor, restricting the effective contact surface area and maximizing interface impedance.</p>
-    <h2>2. Pitting and contact restriction</h2>
-    <p>As contact surfaces pit or roughen, uniform mechanical pressure is lost. Current is forced through microscopic contact pathways (&ldquo;high points&rdquo;), causing intense localized electrical stress and rapid thermal expansion.</p>
-    <h2>3. The thermal feedback loop</h2>
-    <p>According to Joule&rsquo;s Law (I&sup2;R), forcing heavy trailer current through this high-impedance connection converts electrical energy directly into destructive heat (secondary creates a voltage drop), acting as an active heat sink that eventually leads to a cascading thermal melt.</p>
-    <h2>4. Live insertion/extraction and micro-arcing mechanics</h2>
-    <p>A significant threat occurs when end-users connect or disconnect shore cords under live internal loads without turning off the pedestal circuit breaker. This manual switching forces current to bridge the physical air gap during contact engagement or separation:</p>
-    <ul>
-      <li><strong>Micro-arcing and plasma generation:</strong> The current jumping the air gap instantly establishes localized micro-arcs, creating plasma temperatures exceeding 2,700&deg;C.</li>
-      <li><strong>Physical damage:</strong> This thermal energy vaporizes contact metal, accelerating severe pitting, creating mechanical roughness, and laying down carbon tracking paths across structural plastics.</li>
-      <li><strong>Cascading melt failure:</strong> Pitted prongs degrade subsequent mechanical seating, multiplying the resistance. This positive feedback loop accelerates heat generation until the plastic plug housing reaches its softening point, manifesting as the &ldquo;puckered,&rdquo; melted and charred structures frequently discovered in the field. Note: after conducting a proactive audit in 1 campground while there was a regional power outage for several hours, there were a significant number of power cord whips similar or at various stages. This lead to a creative illustration educating the guests and seasonal patrons to turn off their own interior trailers main circuit breaker. However, not all read this and this educational measure is not enough for enforcement.</li>
-    </ul>
-    <div class="callout"><p><strong>Thermal case study:</strong> Using a FLIR thermal camera, with an ambient temperature of 17&deg;C, after 1 hr 3 minutes of inducing a typical oil filled heater drawing 12.53 A, the jaw/blade prongs exhibited 67.9&deg;C thermal temperature on L1 when the experiment was stopped. Note: this particular study used removed post connections that exhibited higher than normal impedance values, which would normally go undetected since circuit analyzers are not used in recreation trailer parks for proactive maintenance activities.</p></div>
-    <h3>Conclusion</h3>
-    <p>Due to the impending UL2299 policy being introduced into the recreational vehicle market, it is the field case studies noted that MNM Coast Power strongly advises that the Industry also provides a safe disconnection point near the travel trailer or park models cord whip in order for the owner to turn off the power before unplugging and plugging into the post since the park owner is not always available to turn of the parks Circuit breaker at the panel, (this should not be used as a on/off switch).</p>
-    <h2>5. Regulatory reporting frame &amp; jurisdictions</h2>
-    <p>Because recreational vehicles bridge transportation equipment and fixed electrical installations, corrections must be filed simultaneously across provincial and federal lines:</p>
-    <ul>
-      <li><strong>Transport Canada (Federal Jurisdiction):</strong> Regulates manufacturing and safety compliance under motor vehicle and trailer acts. Defect reports can lead to national safety recalls. Defect Investigations Division: <a href="tel:+18003330510">1-800-333-0510</a>.</li>
-      <li><strong>Electrical Safety Authority (ESA) of Ontario (Provincial Jurisdiction):</strong> Enforces product safety under Ontario Regulation 438/07. Holds authority to issue public safety alerts, halt regional product sales, and mandate safety remediation. Contact: <a href="tel:+18773727233">1-877-372-7233</a>.</li>
-    </ul>
-    <p style="margin-top:34px"><a class="btn btn-pine" href="#/resources/site-93-remediation">Next: Site 93 before &amp; after &rarr;</a></p>
-  </div></section></main>
-</div>
-
-<!-- ============ SITE 93 ============ -->
-<div class="page" data-page="resources/site-93-remediation">
-  <div class="page-hero"><div class="wrap">
-    <p class="crumb"><a href="#/resources">&larr; Resources</a></p>
-    <h1>Site 93 Remediation: Before &amp; After Conditioning</h1>
-    <p class="lede">A diagnostic engineering report detailing the comprehensive electrical assessment, root-cause analysis, and circuit remediation performed at Site 93.</p>
-  </div></div>
-  <main class="wrap"><section><div class="prose" style="max-width:none">
-    <div class="prose">
-      <h2 style="margin-top:0">Executive summary</h2>
-      <p>Campground electrical pedestals operate under severe environmental exposure and highly dynamic thermal loads, making them exceptionally vulnerable to premature connection degradation.</p>
-      <p>Initial diagnostic evaluations of Site 93 revealed severe high-loop impedance and excessive loaded voltage drop. These conditions were traced to localized atmospheric copper oxidation, thermal stress, and mechanical termination failure within the pedestal junction. Left unchecked, elevated impedance degrades power quality, causes nuisance tripping, stalls sensitive RV equipment, and presents a direct localized fire hazard.</p>
-      <p>Following a targeted multi-trade remediation — comprising mechanical deoxidation, physical conditioning, anti-oxidant chemical treatment, and calibrated re-torquing — the branch circuit was successfully restored to full operational health.</p>
-    </div>
-    <h2 style="font-size:clamp(24px,3.4vw,32px);margin:40px 0 4px">Key performance highlights</h2>
-    <div class="metrics">
-      <div class="metric"><div class="big">&minus;77%</div><p>Hot (Line 1) loop impedance: 0.82 &Omega; down to 0.19 &Omega;</p></div>
-      <div class="metric"><div class="big">&minus;66%</div><p>Neutral return impedance: 0.47 &Omega; down to 0.16 &Omega;</p></div>
-      <div class="metric"><div class="big">4.3%</div><p>Loaded voltage drop, stabilized under a 15 A continuous load</p></div>
-      <div class="metric"><div class="big">+130.9%</div><p>Fault-clearing capacity (ASCC): 152 A up to 351 A</p></div>
-    </div>
-    <div class="prose">
-      <h2>Understanding electrical impedance: what do these numbers mean to customers?</h2>
-      <p>To non-engineering personnel and facility managers, electrical measurements can often seem abstract. Understanding the physical reality of electrical impedance (Z) — measured in Ohms (&Omega;) — is essential to evaluating facility safety and infrastructure longevity.</p>
-      <h3>What is conductor impedance?</h3>
-      <p>In alternating current (AC) electrical systems, impedance (Z) represents the total opposition to electrical current flow. It combines basic resistance (R) and electrical reactance (X). In simple terms, impedance is the electrical equivalent of friction or a restriction inside a pipe.</p>
-      <p>In a healthy 120 V branch circuit supplying a standard campground pedestal, total loop impedance should consistently remain below 0.25 &Omega; to 0.30 &Omega;, depending on the physical length of the wire run from the distribution panel.</p>
-      <h3>The physics of danger: how high impedance generates heat</h3>
-      <p>When electrical impedance rises within a circuit, it does not simply limit power; it actively transforms electrical energy into hazardous waste heat.</p>
-      <p>When heavy RV loads (such as dual rooftop air conditioners, heat pumps, or electric water heaters) draw current (I) through a degraded, high-resistance joint (R), the power dissipated at that specific junction is defined by Joule&rsquo;s Law: <strong>P = I&sup2; &times; R</strong>.</p>
-      <p>Because current is squared in this equation, even minor increases in micro-Ohm connection resistance cause exponential spikes in localized heat generation (P).</p>
-      <h3>Operational consequences of high impedance</h3>
-      <ol>
-        <li><strong>Severe voltage sag &amp; equipment damage:</strong> High impedance causes supply voltage to collapse under load. RV air conditioner compressors operating under low-voltage conditions draw higher current, run significantly hotter, and frequently stall or trip thermal overload switches.</li>
-        <li><strong>Thermal degradation &amp; fire risk:</strong> Elevated resistive heating directly bakes wire nuts, terminal lugs, and conductor insulation. Over time, this leads to carbonization, melting, exposed bare conductors, and localized electrical fires.</li>
-        <li><strong>Compromised fault clearing safety:</strong> Circuit breakers rely on a massive surge of current to trip instantaneously during a direct short circuit. High line impedance acts as a current limiter, dangerously delaying or preventing breaker operation during a catastrophic fault.</li>
-      </ol>
-      <h2>Before vs. after diagnostic performance metrics (Site 93)</h2>
-      <p>Comprehensive diagnostic testing was performed at the pedestal outlet using calibrated digital circuit analyzers (Ideal Industries SureTest &amp; Extech CT70). Measurements were captured under standardized 15 A pulsed load conditions before and after mechanical remediation.</p>
-    </div>
-    <div style="max-width:800px">
-      <table class="ba-table">
-        <thead><tr><th scope="col">Measurement</th><th scope="col">Before</th><th scope="col">After</th></tr></thead>
-        <tbody>
-          <tr><td>Hot (Line 1) loop impedance</td><td>0.82 &Omega;</td><td class="after">0.19 &Omega;</td></tr>
-          <tr><td>Neutral return impedance</td><td>0.47 &Omega;</td><td class="after">0.16 &Omega;</td></tr>
-          <tr><td>Loaded voltage drop (15 A)</td><td>Excessive</td><td class="after">4.3%</td></tr>
-          <tr><td>Available short circuit current (ASCC)</td><td>152 A</td><td class="after">351 A</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <div class="prose">
-      <h2>Photographic evidence &amp; root cause analysis</h2>
-      <p>Physical disassembly of the pedestal wire junction revealed three distinct structural mechanisms that contributed to the severe electrical degradation at Site 93:</p>
-      <h3>Photographic evidence 1: Heavy atmospheric oxidation on neutral conductor bundle</h3>
-      <p>Inspection of the spliced 10/3 neutral bundle revealed heavy, thick green verdigris (copper oxidation) across individual conductor strands. Copper oxide is electrically resistive, severely restricting effective micro-contact surface area between spliced conductors and driving the neutral loop impedance up to 0.47 &Omega;.</p>
-      <h3>Photographic evidence 2: Thermal heat damage &amp; insulation charring</h3>
-      <p>Close visual inspection of adjacent conductor leads showed pronounced dark heat staining and thermal degradation of the white conductor insulation directly adjacent to the splice joint. This physical evidence proves the joint experienced sustained, high-temperature resistive heating under seasonal load.</p>
-      <h3>Photographic evidence 3: Contaminated wire connector &amp; loss of mechanical tension</h3>
-      <p>Internal inspection of the wire nut connector demonstrated copper corrosion transfer and severe contamination along the internal wire spring coil. Cyclical heating and cooling caused thermal expansion relaxation, admitting outdoor moisture and accelerating corrosion buildup.</p>
-      <p><em>(Note: Field photographs of the oxidized neutral strands, thermal insulation discoloration, and contaminated wire connector are archived in the MNM Coast Power Inc. diagnostic case files for client review.)</em></p>
-      <h2>Remediation methodology applied</h2>
-      <p>To permanently recover circuit performance, MNM Coast Power Inc. carried out the following remediation procedure:</p>
-      <ol>
-        <li>De-energization, Lockout/Tagout, and thorough mechanical disassembly of all junction connections.</li>
-        <li>Complete physical deoxidation of copper conductors using non-abrasive 3M Scotch-Brite pads until raw, bright copper metal was re-established without reducing conductor cross-sectional diameter.</li>
-        <li>Generous application of Ideal Noalox anti-oxidant compound across conductor terminations to hermetically seal copper surfaces against ambient air and moisture infiltration.</li>
-        <li>Re-splicing using fresh, properly rated mechanical twist-on connectors with positive mechanical twisting and calibrated tensioning.</li>
-        <li>Verification re-testing using loaded circuit analyzers under 15 A pulsed load, confirming Z L1 dropped from 0.82 &Omega; to 0.19 &Omega; and Z N dropped from 0.47 &Omega; to 0.16 &Omega;.</li>
-      </ol>
-      <h2>Key takeaways &amp; long-term recommendations</h2>
-      <ul>
-        <li><strong>Invisible danger:</strong> Electrical splices that appear mechanically connected can harbor dangerous levels of internal contact resistance that only dynamic loaded impedance testing can expose.</li>
-        <li><strong>Preventative re-conditioning saves money:</strong> Addressing corroded splices proactively prevents costly emergency repairs, protects customer RV electronics from low-voltage destruction, and eliminates electrical fire hazards.</li>
-        <li><strong>Ongoing program:</strong> Implement annual or bi-annual loaded circuit impedance screening across all campground distribution pedestals to ensure stable, reliable power throughout peak summer operating conditions.</li>
-      </ul>
-      <p style="margin-top:34px"><a class="btn btn-gold" href="#/contact">Get your park mapped</a></p>
-    </div>
-  </div></section></main>
-</div>
-
 <!-- ============ CONTACT ============ -->
 <div class="page" data-page="contact">
   <div class="page-hero"><div class="wrap">
@@ -895,7 +734,6 @@
           <li><a href="#/home">Home</a></li>
           <li><a href="#/electrician-services">Electrician Services</a></li>
           <li><a href="#/our-story">Our Story</a></li>
-          <li><a href="#/resources">Resources</a></li>
           <li><a href="#/contact">Contact</a></li>
           <li><a href="https://mnm-coast-power.netlify.app/" target="_blank" rel="noopener">Portal</a></li>
         </ul>
@@ -920,12 +758,9 @@
     'home': 'MNM Coast Power Inc. — Stratford, Ontario | Stop guessing. Start mapping.',
     'electrician-services': 'Electrician Services | MNM Coast Power Inc. — Stratford, Ontario',
     'our-story': 'Our Story | MNM Coast Power Inc. — Stratford, Ontario',
-    'resources': 'Resources | MNM Coast Power Inc. — Stratford, Ontario',
-    'resources/root-cause-analysis': 'Root Cause Analysis of Electrical Corrosion & Circuit Degradation | MNM Coast Power Inc.',
-    'resources/site-93-remediation': 'Site 93 Remediation: Before & After Conditioning | MNM Coast Power Inc.',
     'contact': 'Contact | MNM Coast Power Inc. — Stratford, Ontario'
   };
-  var aliases = { '': 'home', 'resources/site-93-remediation-before-after-conditioning': 'resources/site-93-remediation' };
+  var aliases = { '': 'home' };
   var current = null;
 
   function normalize(key){
